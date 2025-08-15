@@ -1,0 +1,133 @@
+@use "sass:color";
+
+$color-primary: #1d1d1f;
+$color-secondary: #e5e7eb;
+$color-danger: #ef4444;
+$color-white: #ffffff;
+$color-disabled: #f3f4f6;
+$color-text-disabled: #9ca3af;
+$color-focus: rgba(197, 209, 247, 1);
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  border-radius: 6px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+
+  /* Иконки */
+  &__iconLeft,
+  &__iconRight {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  &__iconLeft {
+    margin-right: 8px;
+  }
+
+  &__iconRight {
+    margin-left: 8px;
+  }
+
+  /* Текст */
+  &__text {
+    display: inline-block;
+    text-align: center;
+    flex: 1;
+  }
+
+  /* Размеры */
+  &--l {
+    height: 48px;
+    padding: 0 20px;
+    font-size: 16px;
+  }
+
+  &--m {
+    height: 40px;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  &--s {
+    height: 32px;
+    padding: 0 12px;
+    font-size: 14px;
+  }
+
+  /* Варианты */
+  &--primary {
+    background-color: $color-primary;
+    color: $color-white;
+
+    &:hover:not(:disabled) {
+      background-color: color.adjust($color-primary, $lightness: -5%);
+    }
+
+    &:active:not(:disabled) {
+      background-color: color.adjust($color-primary, $lightness: -10%);
+    }
+
+    &:focus-visible {
+      outline: 3px solid $color-focus;
+    }
+
+    &:disabled {
+      background-color: $color-disabled;
+      color: $color-text-disabled;
+      cursor: not-allowed;
+    }
+  }
+
+  &--secondary {
+    background-color: $color-secondary;
+    color: $color-primary;
+
+    &:hover:not(:disabled) {
+      background-color: color.adjust($color-secondary, $lightness: -5%);
+    }
+
+    &:active:not(:disabled) {
+      background-color: color.adjust($color-secondary, $lightness: -10%);
+    }
+
+    &:focus-visible {
+      outline: 3px solid $color-focus;
+    }
+
+    &:disabled {
+      background-color: $color-disabled;
+      color: $color-text-disabled;
+      cursor: not-allowed;
+    }
+  }
+
+  &--danger {
+    background-color: $color-danger;
+    color: $color-white;
+
+    &:hover:not(:disabled) {
+      background-color: color.adjust($color-danger, $lightness: -5%);
+    }
+
+    &:active:not(:disabled) {
+      background-color: color.adjust($color-danger, $lightness: -10%);
+    }
+
+    &:focus-visible {
+      outline: 3px solid $color-focus;
+    }
+
+    &:disabled {
+      background-color: $color-disabled;
+      color: $color-text-disabled;
+      cursor: not-allowed;
+    }
+  }
+}
