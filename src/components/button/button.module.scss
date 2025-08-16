@@ -1,8 +1,14 @@
 @use "sass:color";
 
-$color-primary: #1d1d1f;
-$color-secondary: #e5e7eb;
-$color-danger: #ef4444;
+$color-primary: rgba(39, 39, 51, 1);
+$color-primary-hover: rgba(21, 21, 21, 1);
+
+$color-secondary: rgba(237, 242, 244, 1);
+$color-secondary-hover: rgba(226, 235, 238, 1);
+
+$color-danger: rgba(229, 36, 33, 1);
+$color-danger-hover: rgba(216, 15, 22, 1);
+
 $color-white: #ffffff;
 $color-disabled: #f3f4f6;
 $color-text-disabled: #9ca3af;
@@ -67,7 +73,7 @@ $color-focus: rgba(197, 209, 247, 1);
     color: $color-white;
 
     &:hover:not(:disabled) {
-      background-color: color.adjust($color-primary, $lightness: -5%);
+      background-color: $color-primary-hover;
     }
 
     &:active:not(:disabled) {
@@ -90,7 +96,7 @@ $color-focus: rgba(197, 209, 247, 1);
     color: $color-primary;
 
     &:hover:not(:disabled) {
-      background-color: color.adjust($color-secondary, $lightness: -5%);
+      background-color: $color-secondary-hover;
     }
 
     &:active:not(:disabled) {
@@ -113,7 +119,7 @@ $color-focus: rgba(197, 209, 247, 1);
     color: $color-white;
 
     &:hover:not(:disabled) {
-      background-color: color.adjust($color-danger, $lightness: -5%);
+      background-color: $color-danger-hover;
     }
 
     &:active:not(:disabled) {
