@@ -112,6 +112,10 @@ $color-focus: rgba(197, 209, 247, 1);
       color: $color-text-disabled;
       cursor: not-allowed;
     }
+
+    svg path {
+      fill: $color-primary;
+    }
   }
 
   &--danger {
