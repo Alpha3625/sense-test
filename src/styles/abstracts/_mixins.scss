@@ -1,0 +1,26 @@
+@use "sass:color";
+@use "./variables" as var;
+
+@mixin button-variant ($bg, $hover, $color) {
+    background-color: $bg;
+    hover: $hover;
+    color: $color;
+
+    &:hover:not(:disabled) {
+        background-color: $hover;
+    }
+
+    &:active:not(:disabled) {
+        background-color: color.adjust($bg, $lightness: -10%);
+    }
+
+    &:focus-visible {
+        outline: 3px solid var.$color-focus;
+    }
+
+    &:disabled {
+        background-color: var.$color-disabled;
+        color: var.$color-text-disabled;
+        cursor: not-allowed;
+    }
+}

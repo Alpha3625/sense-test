@@ -1,0 +1,30 @@
+@use "sass:color";
+
+/* Варианты кнопок */
+$btn-variants: (
+  primary: (
+    bg: #272733,
+    hover: #151515,
+    color: #ffffff,
+  ),
+  secondary: (
+    bg: #edf2f4,
+    hover: #e2ebee,
+    color: #272733,
+  ),
+  danger: (
+    bg: #e52421,
+    hover: #d80f16,
+    color: #ffffff,
+  )
+);
+$color-disabled: #f3f4f6;
+$color-text-disabled: #9ca3af;
+$color-focus: #c5d1f7;
+
+/* Размеры кнопок */
+$btn-sizes: (
+  l: (height: 48px, padding: 0 20px, font-size: 16px),
+  m: (height: 40px, padding: 0 16px, font-size: 14px),
+  s: (height: 32px, padding: 0 12px, font-size: 14px)
+);
